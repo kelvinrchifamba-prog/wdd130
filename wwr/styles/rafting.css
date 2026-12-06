@@ -280,3 +280,68 @@ footer p {
     object-fit: cover;
     border-radius: 6px;
 }
+
+.btn {
+    display: inline-block;
+    background-color: #1b5e20;
+    /* Matches your dark green headings */
+    color: #ffffff;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #2e7d32;
+    /* Slightly lighter green when hovered */
+}
+
+.newsletter-form {
+    max-width: 400px;
+    background-color: #f4f7f4;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #d0dcd0;
+    font-family: Arial, sans-serif;
+}
+
+.newsletter-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333333;
+}
+
+.newsletter-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    /* Prevents input from overflowing the box */
+    font-size: 14px;
+}
+
+.newsletter-form button {
+    background-color: #e65100;
+    /* Bold orange accent color */
+    color: #ffffff;
+    padding: 14px 28px;
+    /* Makes the button bigger */
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.newsletter-form button:hover {
+    background-color: #bf360c;
+    /* Darker orange on hover */
+}
